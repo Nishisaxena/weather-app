@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="search-box">
+        <input id="cityInput" type="text" placeholder="Enter city...">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div class="weather-card">
+
+        <p id="date" class="date"></p>
+
+        <div class="main-info">
+            <img id="mainIcon" class="main-icon">
+            <h1 id="temperature" class="temp"></h1>
+            <p id="condition" class="condition"></p>
+        </div>
+
+        <div class="forecast">
+            <div class="day">
+                <p id="d1temp"></p>
+                <img id="d1icon">
+                <p id="d1name"></p>
+            </div>
+
+            <div class="day">
+                <p id="d2temp"></p>
+                <img id="d2icon">
+                <p id="d2name"></p>
+            </div>
+
+            <div class="day">
+                <p id="d3temp"></p>
+                <img id="d3icon">
+                <p id="d3name"></p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

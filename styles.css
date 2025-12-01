@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Poppins;
+    height: 100vh;
+    background: linear-gradient(135deg, #68a4ff, #007bff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+    width: 350px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    font-size: 17px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    border: none;
+    background: #005eff;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.weather-card {
+    padding: 20px;
+    background: #ffffff20;
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    text-align: center;
+    box-shadow: 0 0 25px #00000050;
+    color: white;
+}
+
+.date {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.main-info {
+    margin-bottom: 20px;
+}
+
+.main-icon {
+    width: 160px;
+}
+
+.temp {
+    font-size: 55px;
+    margin: 10px 0;
+}
+
+.condition {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+.forecast {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.day {
+    width: 30%;
+    background: #ffffff20;
+    border-radius: 15px;
+    padding: 10px 5px;
+}
+
+.day img {
+    width: 40px;
+    margin: 5px 0;
+}
+
+.day p {
+    margin: 0;
+}
